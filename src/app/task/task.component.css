@@ -1,0 +1,134 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main Container */
+h2 {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  font-size: 28px;
+}
+
+/* Input Section */
+input, select {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+input {
+  width: 200px;
+}
+
+select {
+  width: 120px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+/* Add / Update Button */
+button:first-of-type {
+  background: #00c9a7;
+  color: white;
+}
+
+button:first-of-type:hover {
+  background: #00a98b;
+}
+
+/* Task List */
+ul {
+  padding: 0;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+/* Task Card */
+li {
+  list-style: none;
+  background: white;
+  margin: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: scale(1.03);
+}
+
+/* Task Text */
+span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Completed Task */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Buttons inside task */
+li button {
+  background: #ff6b6b;
+  color: white;
+}
+
+li button:hover {
+  background: #e63946;
+}
+
+/* Edit Button */
+li button:nth-child(3) {
+  background: #4dabf7;
+}
+
+li button:nth-child(3):hover {
+  background: #339af0;
+}
+
+/* Done Button */
+li button:nth-child(2) {
+  background: #51cf66;
+}
+
+li button:nth-child(2):hover {
+  background: #40c057;
+}
+
+/* Priority Colors */
+.high {
+  color: red;
+  font-weight: bold;
+}
+
+.medium {
+  color: orange;
+}
+
+.low {
+  color: green;
+}
+.container {
+  text-align: center;
+  padding: 20px;
+}
